@@ -1,0 +1,23 @@
+﻿@model IEnumerable<yczMVC.Models.Yctable>
+
+<h2>Users from YCTable (ycz)</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>UserID</th>
+            <th>UserName</th>
+            <th>UserEmail</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var u in Model)
+        {
+            <tr>
+                <td>@u.UserId</td>
+                <td>@u.UserName</td>
+                <td>@u.UserEmail</td>
+            </tr>
+        }
+    </tbody>
+</table>
